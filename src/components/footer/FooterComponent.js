@@ -4,7 +4,7 @@ const FooterComponent = () => {
   return (
     <footer className='footer'>
       <span>
-          &copy; 2023 Kristijan Bujak. All rights reserved.
+          &copy; 2024 Sami place. All rights reserved.
       </span>
     </footer>
   )
